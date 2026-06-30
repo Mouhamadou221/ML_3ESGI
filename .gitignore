@@ -1,0 +1,6 @@
+.venv/
+.tp_ml_2esgi/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
